@@ -1,0 +1,331 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+*.egg
+*.egg-info/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.py,cover
+.hypothesis/
+.ruff_cache/
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv
+*.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-*
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model files - Large files that shouldn't be committed
+models/
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+*.tflite
+*.pkl
+*.joblib
+*.hdf5
+*.ckpt
+*.mar
+model_cache/
+huggingface_cache/
+torch_cache/
+
+# Data files
+data/vector_store/
+data/documents/*
+!data/documents/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.ldb
+*.log
+*.csv
+*.parquet
+*.feather
+*.pickle
+data/uploads/
+data/temp/
+data/processed/
+data/raw/*.json
+data/raw/*.txt
+!data/raw/sample.txt
+!data/knowledge.txt
+
+# Vector stores
+**/chroma/
+**/faiss_index/
+**/annoy_index/
+**/hnswlib_index/
+**/qdrant/
+**/weaviate/
+**/pinecone/
+**/milvus/
+
+# Logs
+logs/
+*.log
+*.log.*
+logs/**/*.log
+error.log
+access.log
+debug.log
+app.log
+
+# Environment variables
+.env
+.env.production
+.env.development
+.env.local
+.env.*.local
+config.local.py
+secrets.py
+.credentials
+.passwords
+.api_keys
+auth.json
+oauth_credentials.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.lnk
+
+# Application specific
+instance/
+web_build/
+next-env.d.ts
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# Testing
+test_reports/
+test-results/
+*.test.js
+*.spec.js
+cypress/videos/
+cypress/screenshots/
+coverage/
+.nyc_output/
+
+# Docker
+*.pid
+docker-compose.override.yml
+.dockerignore
+Dockerfile.*
+docker-compose.yml
+*.dockerenv
+.docker/
+
+# Kubernetes
+*.kubeconfig
+*.kubeconfig.*
+kubeconfig
+kube-config
+*.k8s.yaml
+*.k8s.yml
+helm/charts/*.tgz
+helm/repositories/
+
+# Cache directories
+.cache/
+.cache/*
+.cache/**/*
+cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+wandb/
+lightning_logs/
+mlruns/
+
+# Secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.cer
+*.keystore
+*.jks
+*.secrets
+secrets/
+secret/
+.aws/
+.gcp/
+.azure/
+
+# Documentation build
+docs/_build/
+docs/build/
+site/
+_site/
+*.pdf
+*.epub
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Large files (>50MB)
+*.7z
+*.dmg
+*.exe
+*.iso
+*.msi
+*.tar.gz
+*.zip
+*.rar
+*.war
+*.jar
+*.mp4
+*.mp3
+*.mov
+*.avi
+*.flv
+*.wmv
+*.mkv
+*.wav
+*.ogg
+*.flac
+
+# Backups
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+temp/
+tmp/
+backup/
+backups/
+
+# Python wheel
+*.whl
+*.egg
+*.egg-info/
+
+# Profiling
+*.prof
+*.profile
+*.stats
+perf/
+profile/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.iml
+.vs/
+*.sln
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+# Flask
+instance/
+.webassets-cache
+.flask_env/
+.flask_session/
+
+# FastAPI
+.fastapi_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Gradio
+gradio_cached_examples/
+gradio_cached_files/
+
+# LangChain
+langchain_debug.log
+langchain_cache/
+.llm_cache/
+
+# Hugging Face
+.huggingface/
+.cache/huggingface/
+.cache/chroma/
+.cache/sentence_transformers/
+.cache/torch/
+.cache/transformers/
+
+# Keep empty directories
+**/.gitkeep
+!.gitkeep
+
+# Project specific
+# Add any project-specific patterns below this line
+
+# Keep sample data but not actual data
+data/documents/.gitkeep
+data/vector_store/.gitkeep
+logs/.gitkeep
+
+# API keys and tokens (add your specific patterns here)
+openai_api_key.txt
+anthropic_api_key.txt
+cohere_api_key.txt
+huggingface_token.txt
+
+# Model weights (specific to your project)
+models/llama-2-*
+models/phi-*
+models/tinyllama-*
+models/mistral-*
+models/llama-3-*
+models/gemma-*
